@@ -36,4 +36,4 @@ Which sources have been selected?
   * ...
 
 ## When ##
-End: March 2015.
+End: May 2015.
