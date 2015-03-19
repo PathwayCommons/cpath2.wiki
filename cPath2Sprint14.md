@@ -1,5 +1,3 @@
-## Introduction ##
-
 ## Goal: ##
 Create final PC2 v7 release.
 
