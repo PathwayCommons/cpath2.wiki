@@ -4,4 +4,4 @@
 
 Old auto-converted pages (need updating):
 
-[[PC to PC2|cPathSquaredArchitecture]]
+[[From PC to PC2|cPathSquaredArchitecture]]
