@@ -1,3 +1,8 @@
+_**PC wiki has been just auto-converted and moved from Google Code 
+and contains mostly outdated pages (are being edited and 
+moved to other places: issues, milestones, READMEs, 
+or removed).**_
+
 # Pathway Commons #
 
 [Pathway Commons](http://www.pathwaycommons.org) (PC) is a convenient single point of access for all publicly accessible pathway information and BioPAX the cornerstone of standardization efforts. The long-term vision is to achieve a complete computable map of the cell across all species and conditions. We aim to provide for the efficient exchange of pathway data; aggregation and integration into a shared public information store; distribution in a value-added, standardized form; and availability to the end-user in the context of domain-specific portals, such as genomics, model organism and bioinformatics web portals, via advanced internet web service technology.
