@@ -19,7 +19,8 @@
   * visualization in e.g. PCViz (one-pathway network)
   * stable link to the page;
   * list organisms?..
+  * use Slush and Gulp tools to develop this app...
 
-Ends: February 2015 (after [cPath2Sprint13](cPath2Sprint13))
+Ends: mid 2015 (e.g., after PC2v8 release)
 
 ...
