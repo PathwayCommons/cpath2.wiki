@@ -14,10 +14,9 @@ http://code.google.com/p/pathway-commons/wiki/cPathSquaredWebService
 
 
 ## Tasks ##
-&lt;wiki:gadget url="http://baderlab.org/GaryBader?action=AttachFile&do=get&target=WeekNumberGoogleGadget.xml" height="50" width="800" border="0" /&gt;
 
-|ID| NAME | DESCRIPTION | ETA | OWNER |  STATUS |  WEEK#21 | WEEK#22|
-|:-|:-----|:------------|:----|:------|:--------|:---------|:-------|
+| ID | NAME | DESCRIPTION | ETA | OWNER |  STATUS |  WEEK#21 | WEEK#22 |
+|:--|:-----|:------------|:----|:------|:--------|:---------|:-------|
 | 1 | SIFNX Converter | Add ability to query interaction attributes |  | Emek | done - with inverse and union accessors |
 | 2 | Graph Queries | Connect graph queries to cpath-service |  | Ozgun | done |
 | 3 | Output Format | Connect GSEA, BINARY-SIF, EXTENDED BINARY-SIF (SIFNX) converters to cpath-service | 1 day | Benjamin | Complete |
