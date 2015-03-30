@@ -21,9 +21,9 @@ cPath2 will be comprised of the following sub-projects or modules:
 We suggest that for some period of time there will exist two Pathway Commons web resources, the old (BioPAX L2, cPath) and new (BioPAX L3, cPath2), at the same time, but only the latter will be actively developed and data there updated. Eventually, the former will become obsolete (when exactly depends on users's feedback and vote).
 
 ## Links ##
-
-  * [Home page](http://www.pathwaycommons.org)
-  * [[cPath2 Design|cPathSquaredWebService]]
-  * [PC2 web service](http://www.pathwaycommons.org/pc2/)
-  * [PC Web Portal](http://www.pathwaycommons.org/pc/)
-  * [PC Web Service](http://www.pathwaycommons.org/pc/webservice.do?cmd=help)
+ * [[cPath2 Design draft|cPathSquaredWebService]]
+ * [[cPath2 Phase 1 draft|Phase1]]
+ * [[cPath2 Phase 2 draft|Phase2]]
+ * [PC2 web service](http://www.pathwaycommons.org/pc2/)
+ * [PC Web Portal](http://www.pathwaycommons.org/pc/)
+ * [PC Web Service](http://www.pathwaycommons.org/pc/webservice.do?cmd=help)
