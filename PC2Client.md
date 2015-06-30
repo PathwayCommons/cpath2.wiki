@@ -64,11 +64,11 @@ in a Maven project, add to the pom.xml the following:
 ```
 
 See also:
-  * [example pom.xml](http://github.com/PathwayCommons/CyPath2/blob/develop/pom.xml) (please ignore OSGi and Cytoscape specifics if you are not making a Cytoscape 3 app);
-  * see also how to use, e.g., client.create\* methods [here](http://github.com/PathwayCommons/CyPath2/blob/develop/src/main/java/org/pathwaycommons/cypath2/internal/CyPC.java);
-  * this project's [tests](https://github.com/PathwayCommons/cpath2/blob/master/cpath-client/src/test/java/cpath/client/CPathClientTest.java) can be used as example too.
-
-Alternatively, simply add the cpath-client _fat_ jar with dependencies to your Java (or JPype) project: grab the latest fat-jar ([from here](http://www.biopax.org/m2repo/snapshots/pathwaycommons/cpath/cpath-client/6.1.0-SNAPSHOT/)).
+* the project's [tests](https://github.com/PathwayCommons/cpath2/blob/master/cpath-client/src/test/java/cpath/client/CPathClientTest.java) can be used as example;
+* more client.create\* examples [here] (http://github.com/PathwayCommons/CyPath2/blob/master/src/main/java/org/pathwaycommons/cypath2/internal/CyPC.java);
+* [example pom.xml](http://github.com/PathwayCommons/CyPath2/blob/develop/pom.xml) (ignore OSGi and Cytoscape specifics if you are not making a Cytoscape 3 app);
+  
+Alternatively, one can add the cpath-client _fat_ jar with dependencies to a Java (or JPype) project: grab the latest fat-jar ([from here](http://www.biopax.org/m2repo/snapshots/pathwaycommons/cpath/cpath-client/6.1.0-SNAPSHOT/)).
 
 
 # Other/Links #
