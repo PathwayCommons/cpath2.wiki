@@ -20,11 +20,11 @@ To develop a swiss-army-knife Java client for the cPath2 web services (BioPAX Le
 **Note:** the latest, stateless client class, is **_CPathClient_**, whereas _CPath2Client_ is the deprecated one (stateful, had problems with HTTP redirects).
 
 ## Usage ##
-[auto-generated documentation](http://pathwaycommons.github.io/cpath2/cpath-client/index.html)
+[auto-generated documentation](http://pathwaycommons.github.io/6.1.0-SNAPSHOT/cpath2/cpath-client/index.html)
 
 ```
 //using the Pathway Commons cPath2 web service URL (default):
-CPathClient client = CPAthClient.newInstance();
+CPathClient client = CPathClient.newInstance();
 // then, result=client.create*Query()...result() or ...stringResult(format), etc.
 ```
 
@@ -53,7 +53,7 @@ in a Maven project, add to the pom.xml the following:
                 <dependency>
                         <groupId>pathwaycommons.cpath</groupId>
                         <artifactId>cpath-client</artifactId>
-                        <version>6.0.0-SNAPSHOT</version>
+                        <version>6.1.0-SNAPSHOT</version>
                 </dependency>
                 <dependency>
                         <groupId>org.biopax.paxtools</groupId>
@@ -68,7 +68,7 @@ See also:
   * see also how to use, e.g., client.create\* methods [here](http://github.com/PathwayCommons/CyPath2/blob/develop/src/main/java/org/pathwaycommons/cypath2/internal/CyPC.java);
   * this project's [tests](https://github.com/PathwayCommons/cpath2/blob/master/cpath-client/src/test/java/cpath/client/CPathClientTest.java) can be used as example too.
 
-Alternatively, simply add the cpath-client _fat_ jar with dependencies to your Java (or JPype) project: grab the latest fat-jar ([from here](http://www.biopax.org/m2repo/snapshots/pathwaycommons/cpath/cpath-client/6.0.0-SNAPSHOT/)).
+Alternatively, simply add the cpath-client _fat_ jar with dependencies to your Java (or JPype) project: grab the latest fat-jar ([from here](http://www.biopax.org/m2repo/snapshots/pathwaycommons/cpath/cpath-client/6.1.0-SNAPSHOT/)).
 
 
 # Other/Links #
