@@ -32,22 +32,11 @@ in a Maven project, add to the pom.xml the following:
 
 ```
             <repositories>
-                <repository>
-                        <id>biopax.releases</id>
-                        <name>BioPAX Repository</name>
-                        <url>http://www.biopax.org/m2repo/releases/</url>
-                        <snapshots>
-                                <enabled>false</enabled>
-                        </snapshots>
-                </repository>
-                <repository>
-                        <id>biopax.snapshots</id>
-                        <name>BioPAX Snapshots Repository</name>
-                        <url>http://www.biopax.org/m2repo/snapshots/</url>
-                        <snapshots>
-                                <enabled>false</enabled>
-                        </snapshots>
-                </repository>
+	        <repository>
+		    <id>ossrh</id>
+		    <name>OSSRH Repository</name>
+		    <url>https://oss.sonatype.org/content/groups/public/</url>
+	        </repository>
             </repositories>
             <dependencies>
                 <dependency>
