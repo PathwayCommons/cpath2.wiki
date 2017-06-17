@@ -20,7 +20,7 @@ To develop a swiss-army-knife Java client for the cPath2 web services (BioPAX Le
 **Note:** the latest, stateless client class, is **_CPathClient_**, whereas _CPath2Client_ is the deprecated one (stateful, had problems with HTTP redirects).
 
 ## Usage ##
-[auto-generated documentation](http://pathwaycommons.github.io/6.1.0-SNAPSHOT/cpath2/cpath-client/index.html)
+[auto-generated documentation](http://pathwaycommons.github.io/cpath2/6.1.0-SNAPSHOT/cpath-client/apidocs/index.html)
 
 ```
 //using the Pathway Commons cPath2 web service URL (default):
