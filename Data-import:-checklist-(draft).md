@@ -4,6 +4,10 @@ This checklist is intended to help formalize the decision-making process for imp
 
 ## Contact
 
+- Homepage - http://www.innatedb.ca
+- Downloads - http://www.innatedb.ca/redirect.do?go=downloadCurated
+- Other information
+
 ## Value
 
 ## Technical
