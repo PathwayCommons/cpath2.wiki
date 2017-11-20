@@ -18,6 +18,8 @@ This checklist is intended to help formalize the decision-making process for imp
 
 ## Format
 - [ ] Available as standard
+  - [ ] BioPAX
+  - [ ] PSI-MI
   - [ ] Does validate
     - [ ] Has gene identifiers 
     - [ ] Has publication references
