@@ -28,18 +28,18 @@ This checklist is intended to help formalize the decision-making process for imp
     - Usability 
       - [ ] Is usable
       - [ ] Not usable
-        - [ ] Provider can do work
-        - [ ] Provider cannot do work
+        - [ ] Provider can do all required work
+        - [ ] Provider cannot do all required work
           - Estimated time, effort
           - Tasks required
   - [ ] Not available as standard
-    - [ ] Provider can work with us
-    - [ ] Provider cannot do work
+    - [ ] Provider can do all required work
+    - [ ] Provider cannot do all required work
       - Estimated time, effort
       - Tasks required
 
 
-
+## Data
 
 
 
