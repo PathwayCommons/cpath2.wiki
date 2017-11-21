@@ -48,9 +48,12 @@ This checklist is intended to help formalize the decision-making process for imp
   
 ## Maintenance
 
-- [ ] Provider will host 
-- [ ] Pathway Commons will host
-  - [ ] Data is updated
+- Hosting
+  - [ ] Provider will host 
+  - [ ] Pathway Commons will host
+- Updates
+  - [ ] Data will not be updated
+  - [ ] Data will be updated
 
 ## Licensing 
 
