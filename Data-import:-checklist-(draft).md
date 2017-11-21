@@ -51,7 +51,8 @@ This checklist is intended to help formalize the decision-making process for imp
       - [ ] Pathway Commons must do required work
         - Estimated time, effort
         - Tasks required
-          - Critical errors
+          - Critical issues
+          - Non-critical issues
           - Converter
             - [ ] New
             - [ ] Update existing
