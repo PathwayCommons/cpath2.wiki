@@ -54,8 +54,11 @@ This checklist is intended to help formalize the decision-making process for imp
 
 ## Licensing 
 
-- [ ] Available without restriction
-- [ ] Restrictions on for-profit use 
-- [ ] Restrictions on data modification
+- Use
+  - [ ] Free for academic and commercial use
+  - [ ] Restrictions on commercial use 
+- Redistribution
+  - [ ] Explicit permission required
+  - [ ] Restriction on data modification
 
  
