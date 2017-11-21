@@ -59,7 +59,8 @@ This checklist is intended to help formalize the decision-making process for imp
 
 - Use
   - [ ] Free for academic and commercial use
-  - [ ] Restrictions on commercial use 
+  - [ ] Restrictions on commercial use
+  - [ ] Restrictions on academic and commercial use 
 - Redistribution
   - [ ] Explicit permission required
   - [ ] Restriction on data modification
