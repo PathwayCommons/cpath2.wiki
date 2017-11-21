@@ -2,10 +2,16 @@
 
 This checklist is intended to help formalize the decision-making process for importing new data into Pathway Commons. The aim is to help structure and update information about providers along with useful considerations about the data and the actual status of import.  
 
+## General
+  - Homepage  
+  - Downloads 
+ 
 ## Contact
-  - Homepage - 
-  - Downloads - 
   - Primary
+    - Name
+    - Email
+    - Position 
+  - Technical
     - Name
     - Email
     - Position 
@@ -64,5 +70,6 @@ This checklist is intended to help formalize the decision-making process for imp
 - Redistribution
   - [ ] Explicit permission required
   - [ ] Restriction on data modification
+  - [ ] Must provide data access logs
 
  
