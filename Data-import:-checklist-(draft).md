@@ -20,10 +20,15 @@ This checklist is intended to help formalize the decision-making process for imp
 
 - Uniqueness 
 - Size (No. interactions)   
-- Curation
+- [ ] Curated
 - Database identifiers
 - Publications associated
-- Biological area covered
+- Biological areas
+  - [ ] Immunity
+  - [ ] Metabolism
+  - [ ] Drugs 
+- Species
+  - [ ] human
 
 ## Format
 - [ ] Available as standard
