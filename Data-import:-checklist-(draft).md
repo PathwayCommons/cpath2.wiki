@@ -15,6 +15,7 @@ This checklist is intended to help formalize the decision-making process for imp
     - Name
     - Email
     - Position 
+  - Helpdesk
 
 ## Value
 
@@ -45,11 +46,16 @@ This checklist is intended to help formalize the decision-making process for imp
       - [ ] Pathway Commons must do required work
         - Estimated time, effort
         - Tasks required
+          - Converter
+            - [ ] New
+            - [ ] Update existing
 - [ ] Not available as standard
   - [ ] Provider can do all required work
   - [ ] Pathway Commons will do required work
     - Estimated time, effort
     - Tasks required
+      - [ ] Create mapping document
+      
 
 ## Data (post-conversion)
 - [ ] Can load in partial data
