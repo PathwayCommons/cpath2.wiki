@@ -39,6 +39,8 @@ This checklist is intended to help formalize the decision-making process for imp
 ## Format
 - [ ] Available as standard
   - [ ] BioPAX
+    - [ ] Level 2
+    - [ ] Level 3
   - [ ] PSI-MI
   - [ ] Does validate
     - [ ] Has gene identifiers 
@@ -52,10 +54,7 @@ This checklist is intended to help formalize the decision-making process for imp
         - Estimated time, effort
         - Tasks required
           - Critical issues
-          - Non-critical issues
-          - Converter
-            - [ ] New
-            - [ ] Update existing
+          - Non-critical issues         
 - [ ] Not available as standard
   - [ ] Provider can do all required work
   - [ ] Pathway Commons will do required work
