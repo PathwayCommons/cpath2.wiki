@@ -5,6 +5,7 @@ This checklist is intended to help formalize the decision-making process for imp
 ## General
   - Homepage  
   - Downloads 
+  - Publications
  
 ## Contact
   - Primary
@@ -44,8 +45,8 @@ This checklist is intended to help formalize the decision-making process for imp
     - [ ] Has publication references
     - Estimated coverage
   - Usability 
-    - [ ] Is usable
-    - [ ] Not usable
+    - [ ] Is immediately usable
+    - [ ] Not immediately usable
       - [ ] Provider can do all required work
       - [ ] Pathway Commons must do required work
         - Estimated time, effort
