@@ -28,6 +28,10 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] Immunity
   - [ ] Metabolism
   - [ ] Drugs 
+  - [ ] Signalling 
+  - [ ] Gene regulatory network
+  - [ ] Genetic interactions
+  - [ ] Interactions (PPI, DNA, RNA) 
 - Species
   - [ ] human
 
