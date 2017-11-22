@@ -2,6 +2,9 @@
 
 This checklist is intended to help formalize the decision-making process for importing new data into Pathway Commons. The aim is to help structure and update information about providers along with useful considerations about the data and the actual status of import.  
 
+> Format: Could paste template below into each github issue for data import and fill out?
+> Triage: Could assign wegihts to each of the categories and triage accordingly?
+
 ## General
   - Homepage: [url]   
   - Downloads: [url]  
