@@ -1,41 +1,46 @@
-# Introduction
+## Introduction
 
 This checklist is intended to help formalize the decision-making process for importing new data into Pathway Commons. The aim is to help structure and update information about providers along with useful considerations about the data and the actual status of import.  
 
 ## General
-  - Homepage  
-  - Downloads 
-  - Publications
+  - Homepage: [url]   
+  - Downloads: [url]  
+  - Publications: [list PMIDs]
  
 ## Contact
   - Primary
-    - Name
-    - Email
-    - Position 
+    - Name:  
+    - Email: 
+    - Position:   
   - Technical
-    - Name
-    - Email
-    - Position 
+    - Name:
+    - Email:
+    - Position: 
   - Helpdesk
 
 ## Value
 
-- Uniqueness 
-- Size (No. interactions)   
-- [ ] Curated
-- Database identifiers
-- Publications associated
-- Biological areas
+- Uniqueness: [Scale 1 - 10]
+- Size:  [No. interactions]   
+- Richness 
+  - [ ] Curated
+  - [ ] Database identifiers
+  - [ ] Publications
+- Conceptual area
   - [ ] Immunity
   - [ ] Metabolism
   - [ ] Drugs 
   - [ ] Signalling 
-  - [ ] Gene regulatory network
+  - [ ] Gene regulatory
   - [ ] Genetic interactions
-  - [ ] Interactions (PPI, DNA, RNA) 
+  - [ ] Molecular interactions 
 - Species
-  - [ ] human
-
+  - [ ] human 
+  - [ ] mouse
+  - [ ] yeast
+  - [ ] bacteria
+  - Other: 
+  
 ## Format
 - [ ] Available as standard
   - [ ] BioPAX
@@ -47,27 +52,27 @@ This checklist is intended to help formalize the decision-making process for imp
     - [ ] Has publication references
     - Estimated coverage
   - Usability 
-    - [ ] Is immediately usable
+    - [ ] Immediate
     - [ ] Not immediately usable
       - [ ] Provider can do all required work
       - [ ] Pathway Commons must do required work
-        - Estimated time, effort
-        - Tasks required
+        - Estimated time: [hours/days/weeks]
+        - Tasks 
           - Critical issues
           - Non-critical issues         
-- [ ] Not available as standard
+- [ ] Non-standard
   - [ ] Provider can do all required work
   - [ ] Pathway Commons will do required work
-    - Estimated time, effort
-    - Tasks required
-      - [ ] Create mapping document
+    - Estimated time: [hours/days/weeks]
+    - Tasks
+      - [ ] Mapping document required
       
 
 ## Data (post-conversion)
 - [ ] Can load in partial data
 - Compatibility
   - [ ] SIF 
-  - [ ] Visualization 
+  - [ ] SBGN-ML 
   
 ## Maintenance
 
