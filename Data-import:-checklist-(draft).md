@@ -83,6 +83,7 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] Provider will host 
   - [ ] Pathway Commons will host
 - Updates
+  - Last update: [MM/DD/YYYY]
   - [ ] Data will not be updated
   - [ ] Data will be updated
 
