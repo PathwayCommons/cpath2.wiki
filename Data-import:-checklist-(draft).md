@@ -17,8 +17,8 @@ This checklist is intended to help formalize the decision-making process for imp
     - Immediate: [ PSI-MI; PSI-MITAB; BIOPAX ]
       - [ ] Validates
     - [ ] Not immediately usable
-      - [ ] Provider can do all required work
-      - [ ] Pathway Commons must do required work
+      - Effort: [Provider; PC]
+      - Hosting: [Provider; PC]       
   - Publication: [PMID]
   - Availability: [ free; academic; other ]
     
@@ -54,11 +54,6 @@ This checklist is intended to help formalize the decision-making process for imp
     - [ ] Can download/extract only human 
   - Other: [ text ]
   
-## Maintenance
-
-- Hosting
-  - [ ] Provider will host 
-  - [ ] Pathway Commons will host
 
 
 ## Licensing 
