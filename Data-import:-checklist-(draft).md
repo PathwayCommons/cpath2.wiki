@@ -21,6 +21,13 @@ This checklist is intended to help formalize the decision-making process for imp
       - Hosting: [Provider; PC]       
   - Publication: [PMID]
   - Availability: [ free; academic; other ]
+    - [ ] Free for academic and commercial use
+    - [ ] Restrictions on commercial use
+    - [ ] Restrictions on academic and commercial use 
+    - Redistribution
+      - [ ] Explicit permission required
+      - [ ] Restriction on data modification
+      - [ ] Must provide data access logs
     
 ## Contact
   - Primary
@@ -53,18 +60,6 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] human
     - [ ] Can download/extract only human 
   - Other: [ text ]
-  
 
-
-## Licensing 
-
-- Use
-  - [ ] Free for academic and commercial use
-  - [ ] Restrictions on commercial use
-  - [ ] Restrictions on academic and commercial use 
-- Redistribution
-  - [ ] Explicit permission required
-  - [ ] Restriction on data modification
-  - [ ] Must provide data access logs
 
  
