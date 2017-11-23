@@ -11,7 +11,12 @@ This checklist is intended to help formalize the decision-making process for imp
   - Downloads: [url] 
   - Homepage: [url]
   - Logo: [url]
-  - Format: [text]
+  - Format: [text]  
+    - Immediate: [ PSI-MI; PSI-MITAB; BIOPAX ]
+      - [ ] Validates
+    - [ ] Not immediately usable
+      - [ ] Provider can do all required work
+      - [ ] Pathway Commons must do required work
   - Publication: [PMID]
   - Availability: [ free; academic; other ]
     
@@ -30,10 +35,10 @@ This checklist is intended to help formalize the decision-making process for imp
 
 - [ ] Curated
 - Size:  [No. interactions]   
-- Richness 
+- References
   - [ ] Standard biological IDs
   - [ ] Other IDs registered in MIRIAM
-  - [ ] Publications
+  - [ ] Publication IDs
 - Conceptual area
   - [ ] Immunity
   - [ ] Metabolism
@@ -46,39 +51,6 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] human
     - [ ] Can download/extract only human 
   - Other: [ text ]
-  
-## Format
-- [ ] Available as standard
-  - [ ] BioPAX
-    - [ ] Level 2
-    - [ ] Level 3
-  - [ ] PSI-MI
-  - [ ] Does validate
-    - [ ] Has gene identifiers 
-    - [ ] Has publication references
-    - Estimated coverage
-  - Usability 
-    - [ ] Immediate
-    - [ ] Not immediately usable
-      - [ ] Provider can do all required work
-      - [ ] Pathway Commons must do required work
-        - Estimated time: [hours/days/weeks]
-        - Tasks 
-          - Critical issues
-          - Non-critical issues         
-- [ ] Non-standard
-  - [ ] Provider can do all required work
-  - [ ] Pathway Commons will do required work
-    - Estimated time: [hours/days/weeks]
-    - Tasks
-      - [ ] Mapping document required
-      
-
-## Data (post-conversion)
-- [ ] Can load in partial data
-- Compatibility
-  - [ ] SIF 
-  - [ ] SBGN-ML 
   
 ## Maintenance
 
