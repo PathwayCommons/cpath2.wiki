@@ -6,9 +6,17 @@ This checklist is intended to help formalize the decision-making process for imp
 > Triage: Could assign weights to each of the categories and triage accordingly?
 
 ## General
-  - Homepage: [url]   
-  - Downloads: [url]  
-  - Publications: [list PMIDs]
+  - Name
+  - Description
+  - Downloads: [url] 
+  - Homepage: [url]
+  - Logo: [url]
+  - Format: [text]
+  - Publication: [PMID]
+  - Availability 
+    - [ ] free
+    - [ ] not free
+    - [ ] academic
  
 ## Contact
   - Primary
@@ -23,10 +31,9 @@ This checklist is intended to help formalize the decision-making process for imp
 
 ## Value
 
-- Uniqueness: [Scale 1 - 10]
+- [ ] Curated
 - Size:  [No. interactions]   
 - Richness 
-  - [ ] Curated
   - [ ] Database identifiers
   - [ ] Publications
 - Conceptual area
