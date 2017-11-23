@@ -31,7 +31,8 @@ This checklist is intended to help formalize the decision-making process for imp
 - [ ] Curated
 - Size:  [No. interactions]   
 - Richness 
-  - [ ] Database identifiers
+  - [ ] Standard biological IDs
+  - [ ] Other IDs registered in MIRIAM
   - [ ] Publications
 - Conceptual area
   - [ ] Immunity
@@ -43,7 +44,7 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] Molecular interactions 
 - Species
   - [ ] human
-    - [ ] Can download/extract  
+    - [ ] Can download/extract only human 
   - Other: [ text ]
   
 ## Format
