@@ -13,10 +13,7 @@ This checklist is intended to help formalize the decision-making process for imp
   - Logo: [url]
   - Format: [text]
   - Publication: [PMID]
-  - Availability 
-    - [ ] free
-    - [ ] academic
-    - [ ] other
+  - Availability: [ free; academic; other ]
     
 ## Contact
   - Primary
@@ -45,11 +42,9 @@ This checklist is intended to help formalize the decision-making process for imp
   - [ ] Genetic interactions
   - [ ] Molecular interactions 
 - Species
-  - [ ] human 
-  - [ ] mouse
-  - [ ] yeast
-  - [ ] bacteria
-  - Other: 
+  - [ ] human
+    - [ ] Can download/extract  
+  - Other: [ text ]
   
 ## Format
 - [ ] Available as standard
