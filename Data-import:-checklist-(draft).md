@@ -8,6 +8,8 @@ This checklist is intended to help formalize the decision-making process for imp
 ## General
   - Name
   - Description
+  - Last update: [MM/DD/YYYY]    
+    - Update frequency: [ Never; period ]
   - Downloads: [url] 
   - Homepage: [url]
   - Logo: [url]
@@ -57,10 +59,7 @@ This checklist is intended to help formalize the decision-making process for imp
 - Hosting
   - [ ] Provider will host 
   - [ ] Pathway Commons will host
-- Updates
-  - Last update: [MM/DD/YYYY]
-  - [ ] Data will not be updated
-  - [ ] Data will be updated
+
 
 ## Licensing 
 
