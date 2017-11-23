@@ -15,9 +15,9 @@ This checklist is intended to help formalize the decision-making process for imp
   - Publication: [PMID]
   - Availability 
     - [ ] free
-    - [ ] not free
     - [ ] academic
- 
+    - [ ] other
+    
 ## Contact
   - Primary
     - Name:  
