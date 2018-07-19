@@ -24,7 +24,7 @@ in a Maven project, add to the pom.xml the following:
                 <dependency>
                         <groupId>pathwaycommons.cpath</groupId>
                         <artifactId>cpath-client</artifactId>
-                        <version>7.0.0-SNAPSHOT</version>
+                        <version>10.0.0-SNAPSHOT</version>
                 </dependency>
                 <dependency>
                         <groupId>org.biopax.paxtools</groupId>
@@ -35,9 +35,9 @@ in a Maven project, add to the pom.xml the following:
 ```
 
 See also:
-* the project's [tests](https://github.com/PathwayCommons/cpath2/blob/master/cpath-client/src/test/java/cpath/client/CPathClientTest.java) can be used as example;
+* the project's [tests](https://github.com/PathwayCommons/cpath2-client/blob/master/src/test/java/cpath/client/CPathClientTest.java) can be used as example;
   
-Alternatively, one can add the cpath-client _fat_ jar with dependencies to a Java (or JPype) project: grab the latest fat-jar ([from here](https://oss.sonatype.org/content/groups/public/pathwaycommons/cpath/cpath-client/7.0.0-SNAPSHOT/)).
+Alternatively, one can add the cpath-client _fat_ jar with dependencies to a Java (or JPype) project: grab the latest fat-jar ([from here](https://oss.sonatype.org/content/groups/public/pathwaycommons/cpath/cpath-client/10.0.0-SNAPSHOT/)).
 
 
 # Other/Links #
